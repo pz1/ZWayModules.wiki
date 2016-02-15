@@ -11,7 +11,7 @@ Apply power, and wait two minutes or so to let the system start.
 
 Login to your RaspberryPi with [Putty](http://www.putty.org/) or similar secure client
 Do a basic configuration with:
-**sudo raspi-config**
+**sudo raspi-config**   
 There:
 - Do Expand File system
 - Iternationalisation
