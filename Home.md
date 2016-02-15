@@ -1,4 +1,7 @@
 ###Prepare RaspberryPi
+_Summary of my system_   
+Z-Way **2.2.1-rc7** on RaspiB/[RaZberry](http://razberry.zwave.me/index.php?id=9) and **2.2.1-rc7** on Raspi2/[UZB1](http://www.z-wave.me/index.php?id=28)
+
 Download Rasbian-jessie-lite from [raspberrypi.org](https://www.raspberrypi.org/downloads/raspbian/)
 Write image to SD card with [Win32diskimager](https://sourceforge.net/projects/win32diskimager/) or similar
 Insert SDcard in Raspberry (and if not yet done so Zwave>me RaZberry or UZB1) while disconnected. 
