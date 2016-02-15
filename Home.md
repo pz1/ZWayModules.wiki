@@ -10,11 +10,11 @@ Insert SDcard in Raspberry (and if not yet done so Zwave>me RaZberry or UZB1) wh
 Apply power, and wait two minutes or so to let the system start.
 
 Login to your RaspberryPi with [Putty](http://www.putty.org/) or similar secure client   
-Do a basic configuration with:
+Do a basic configuration with:   
 **sudo raspi-config**   
 There:
 - Do Expand File system
-- Iternationalisation
+- Internationalisation
      - Set your TimeZone   
 
 Optional if you have more than one Raspberrypi do a rename:
@@ -31,7 +31,8 @@ tmpfs /var/run tmpfs defaults,noatime,nosuid,mode=0755,size=8m 0 0
 ```
 Save with [CTRL]-O, and is successful exit with [CTRL]-X
 
-**Reboot your Raspberrypi**
+Restart your Raspberrypi:   
+**sudo reboot**
 
 Recommendation: Now make a copy of your SDcard to serve as a base image for future rebuilds. Issue command
 
