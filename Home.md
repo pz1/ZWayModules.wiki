@@ -9,7 +9,7 @@ Write image to SD card with [Win32diskimager](https://sourceforge.net/projects/w
 Insert SDcard in Raspberry (and if not yet done so Zwave>me RaZberry or UZB1) while disconnected. 
 Apply power, and wait two minutes or so to let the system start.
 
-Login to your RaspberryPi with [Putty](http://www.putty.org/) or similar secure client
+Login to your RaspberryPi with [Putty](http://www.putty.org/) or similar secure client   
 Do a basic configuration with:
 **sudo raspi-config**   
 There:
