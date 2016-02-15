@@ -39,4 +39,4 @@ Recommendation: Now make a copy of your SDcard to serve as a base image for futu
 
 And wait 3 minutes before disconnecting the power.
 
-- to be completed -
+`to be completed`
