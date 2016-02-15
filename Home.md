@@ -1,6 +1,7 @@
 ###Prepare RaspberryPi
 _Summary of my system_   
-Z-Way **2.2.1-rc7** on RaspiB/[RaZberry](http://razberry.zwave.me/index.php?id=9) and **2.2.1-rc7** on Raspi2/[UZB1](http://www.z-wave.me/index.php?id=28)
+Z-Way **2.2.1-rc7** on RaspiB/[RaZberry](http://razberry.zwave.me/index.php?id=9) and **2.2.1-rc7** on Raspi2/[UZB1](http://www.z-wave.me/index.php?id=28)   
+These systems are sattelites to my OpenRemote Pro 1.4.0 on DS212+ DSM 4.3-3827 See [OpenRemote UI](http://www.openremote.org/x/nwFWAQ)],
 
 _HowTo_   
 Download Rasbian-jessie-lite from [raspberrypi.org](https://www.raspberrypi.org/downloads/raspbian/)
