@@ -1,3 +1,4 @@
+## Work in progress not everything here has been thoroughly tested
 ###Prepare RaspberryPi
 _Summary of my system (20160215)_   
 Z-Way **2.2.1-rc7** on RaspiB/[RaZberry](http://razberry.zwave.me/index.php?id=9) and **2.2.1-rc7** on Raspi2/[UZB1](http://www.z-wave.me/index.php?id=28)   
@@ -28,8 +29,12 @@ Append following two lines at the bottom of file _fstab_:
 ```
 tmpfs /var/log tmpfs defaults,noatime,nosuid,mode=0755,size=128m 0 0
 tmpfs /var/run tmpfs defaults,noatime,nosuid,mode=0755,size=8m 0 0
+tmpfs /var/tmp tmpfs nodev,nosuid,size=50M 0 0
 ```
 Save with [CTRL]-O, and is successful exit with [CTRL]-X
+
+Permanently disable the use of SD-swapfile. (Answer Yes in the following instruction)    
+**sudo apt-get remove dphys-swapfile**
 
 Restart your Raspberrypi:   
 **sudo reboot**
