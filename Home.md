@@ -5,7 +5,7 @@ Z-Way **2.2.1-rc7** on RaspiB/[RaZberry](http://razberry.zwave.me/index.php?id=9
 These systems are sattelites to my OpenRemote Pro 1.4.0 on DS212+ DSM 4.3-3827 See [OpenRemote UI](http://www.openremote.org/x/nwFWAQ)
 
 _HowTo_   
-Download Rasbian-jessie-lite from [raspberrypi.org](https://www.raspberrypi.org/downloads/raspbian/)
+Download **Rasbian-jessie-lite** from [raspberrypi.org](https://www.raspberrypi.org/downloads/raspbian/)
 Write image to SD card with [Win32diskimager](https://sourceforge.net/projects/win32diskimager/) or similar
 Insert SDcard in Raspberry (and if not yet done so Zwave>me RaZberry or UZB1) while disconnected. 
 Apply power, and wait two minutes or so to let the system start.
