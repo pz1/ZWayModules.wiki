@@ -31,7 +31,6 @@ Exit this configurator, but do not reboot until you have done the following conf
 To reduce SD card wear, disable swapping, and create a ramdisk for some heavily used directories. **Nota bene:** after power off the contents of these files are lost.   
 Append following two lines at the bottom of file _fstab_:
 ```
-dphys-swapfile swapoff
 tmpfs /var/log tmpfs defaults,noatime,nosuid,mode=0755,size=128m 0 0
 tmpfs /var/run tmpfs defaults,noatime,nosuid,mode=0755,size=8m 0 0
 ```
