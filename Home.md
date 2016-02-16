@@ -10,7 +10,11 @@ Write image to SD card with [Win32diskimager](https://sourceforge.net/projects/w
 Insert SDcard in Raspberry (and if not yet done so Zwave>me RaZberry or UZB1) while disconnected. 
 Apply power, and wait two minutes or so to let the system start.
 
-Login to your RaspberryPi with [Putty](http://www.putty.org/) or similar secure client   
+Login to your RaspberryPi with [Putty](http://www.putty.org/) or similar secure client. Give the following two commands:   
+
+**sudo apt-get update**   
+**sudo apt-get dist-upgrade**   
+
 Do a basic configuration with:   
 **sudo raspi-config**   
 There:
@@ -32,9 +36,6 @@ tmpfs /var/log tmpfs defaults,noatime,nosuid,mode=0755,size=128m 0 0
 tmpfs /var/run tmpfs defaults,noatime,nosuid,mode=0755,size=8m 0 0
 ```
 Save with [CTRL]-O, and is successful exit with [CTRL]-X
-
-Permanently disable the use of SD-swapfile. (Answer Yes in the following instruction)    
-**sudo apt-get remove dphys-swapfile**
 
 Restart your Raspberrypi:   
 **sudo reboot**
