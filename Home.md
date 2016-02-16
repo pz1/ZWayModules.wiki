@@ -29,7 +29,6 @@ Append following two lines at the bottom of file _fstab_:
 ```
 tmpfs /var/log tmpfs defaults,noatime,nosuid,mode=0755,size=128m 0 0
 tmpfs /var/run tmpfs defaults,noatime,nosuid,mode=0755,size=8m 0 0
-tmpfs /var/tmp tmpfs nodev,nosuid,size=50M 0 0
 ```
 Save with [CTRL]-O, and is successful exit with [CTRL]-X
 
