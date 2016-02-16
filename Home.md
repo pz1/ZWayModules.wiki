@@ -26,7 +26,12 @@ Optional if you have more than one Raspberrypi do a rename:
 - Advanced
      - Hostname   
    
-Exit this configurator, but do not reboot until you have done the following configuration settings.   
+Exit this configurator, and let it reboot. 
+
+Next install the appropriate Zway version and restart  
+**wget -q -O - razberry.z-wave.me/install/v2.2.1-rc7 | sudo bash**   
+**sudo reboot**   
+  
 **sudo nano /etc/fstab**   
 To reduce SD card wear, create a ramdisk for some heavily used directories. **Nota bene:** after power off the contents of these files are lost.   
 Append following two lines at the bottom of file _fstab_:
