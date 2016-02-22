@@ -1,11 +1,11 @@
 ##Work in progress should be ready in a couple of days    
-## Prepare Disk
+## Prepare SD card
 [See here](https://github.com/pz1/ZWayModules/wiki/Prepare-RaspberryPi)
 
 ## Backup
 Routinely backup the following:
 - With the Expert User Interface **Network/Control/Create Backup**
-- With SmartHome click tools icon in top right corner **Management/Backup**   
+- With SmartHome, click tools icon in top right corner **Management/Backup**   
 - Save all userModules on a solid storage medium (you might later not be able to access a specific version of your favourite module)    
 
 ## Restore
@@ -13,6 +13,9 @@ The prerequisite for a restore is that your Z-Wave controller is undamaged and s
 - Reboot Raspberry Pi, and after some 5 minutes with the Expert User Interface see if you have lost any Z-Wave device settings. If so do a limited restore with **Network/Control/Restore** (don't tick the second check box)   
 ![](https://github.com/pz1/ZWayModules/blob/master/backuplimited.PNG)   
 
-- If you do use SmartHome click tools icon in top right corner **Management/Restore**. Do tick the checkbox there. I have not tested this yet, but I think that with this restore, you do not need the restore under the first bullet point.      
+- If you do use SmartHome, click tools icon in top right corner **Management/Restore**. Do tick the checkbox there. I have not tested this yet, but I think that with this restore, you do not need the restore under the first bullet point.      
    
 ## Clone   
+The following steps describe how to rebuild from existing backup files a functional copy for a (dis)similar system. The procedure was tested on backup sources from a _RaspberryPi B with RaZberry_ add-on, to a target _RaspberryPi 2 with UZB1_ stick.    
+- If you have not yet done so, [prepare a SD card](https://github.com/pz1/ZWayModules/wiki/Prepare-RaspberryPi)
+- Because in this procedure you have to copy your devices to a new controller, you **must** do a full restore with the Expert User Interface. So do **Network/Control/Restore** and do tick both checkboxes.    
