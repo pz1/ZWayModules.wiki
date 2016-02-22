@@ -1,4 +1,6 @@
+#Work in progress should be ready in a couple of days    
 ## Prepare Disk
+[See here](https://github.com/pz1/ZWayModules/wiki/Prepare-RaspberryPi)
 
 ## Backup
 Routinely backup the following:
