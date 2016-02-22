@@ -28,7 +28,9 @@ Next install a stable Zway version followed by a restart of the raspberrypi.
 **wget -q -O - razberry.z-wave.me/install/v2.2.1 | sudo bash**   
 **sudo reboot**   
 #### Use ramdisk for log files (Optional)    
-To reduce SD card wear, create a ramdisk for some heavily used directories. **Nota bene:** after power off the contents of these files are lost.     
+To reduce SD card wear, create a ramdisk for some heavily used directories.    
+**Nota bene:** after power off the contents of these files are lost.     
+
 **sudo nano /etc/fstab**   
 Append following two lines at the bottom of file _fstab_:
 ```
