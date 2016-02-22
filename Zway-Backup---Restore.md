@@ -9,7 +9,8 @@ Routinely backup the following:
 - All userModules on your installation    
 
 ## Restore
-The prerequisite for a restore is that your Z-Wave controller is undamaged and still has all devices included. If not, do follow the Clone procedure    
+The prerequisite for a restore is that your Z-Wave controller is undamaged and still has all devices included. If not, do follow the Clone procedure.    
+- Reboot Raspberry Pi, and after some 5 minutes with the Expert User Interface see if you have lost any Z-Wave device settings. If so do a limited restore with **Network/Control/Restore** (don't tick the second check box)
 
    
 ## Clone   
