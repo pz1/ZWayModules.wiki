@@ -27,6 +27,7 @@ Exit this configurator, and let it reboot.
 Next install a stable Zway version followed by a restart of the raspberrypi.  
 **wget -q -O - razberry.z-wave.me/install/v2.2.1 | sudo bash**   
 **sudo reboot**   
+***   
 #### Use ramdisk for log files (Optional)    
 To reduce SD card wear, create a ramdisk for some heavily used directories.    
 **Nota bene:** after power off the contents of these files are lost.     
@@ -37,15 +38,20 @@ Append following two lines at the bottom of file _fstab_:
 tmpfs /var/log tmpfs defaults,noatime,nosuid,mode=0755,size=128m 0 0
 tmpfs /var/run tmpfs defaults,noatime,nosuid,mode=0755,size=8m 0 0
 ```
-Save with [CTRL]-O, and is successful exit with [CTRL]-X
+Save with [CTRL]-O, and is successful exit with [CTRL]-X    
 #### Install drivers for UPS Pico (Optional)      
+UPS Pico is a power backup system that dependent on the used battery can cope with power outages of a few minutes to a couple of hours.    
 [UPS Pico site](http://www.pimodules.com/)    
 \<to be completed\>     
 #### Install WiringPi (Optional)
+I do use this module for controlling some device via the GPIO    
 [WiringPi site](http://wiringpi.com/)       
 \<to be completed\>     
 #### Install OpenRemote (Optional)    
-\<to be completed\>     
+I do use [OpenRemote](http://www.openremote.org/x/nwFWAQ) as visualisation and integration platform for two ZWay satellites. At present it runs on a NAS    
+This installation is probably only usefull to do on a RaspberryPi 2    
+\<to be completed\>    
+*** 
 #### Finalise installation   
 Restart your Raspberrypi:   
 **sudo reboot**
