@@ -1,5 +1,3 @@
-## Work in progress not everything here has been thoroughly tested
-###Prepare RaspberryPi
 _Summary of my system (20160221)_   
 Z-Way **2.2.1** on RaspiB/[RaZberry](http://razberry.zwave.me/index.php?id=9) and **2.2.1-rc7** on Raspi2/[UZB1](http://www.z-wave.me/index.php?id=28)   
 These systems are sattelites to my OpenRemote Pro 1.4.0 on DS212+ DSM 4.3-3827 See [OpenRemote UI](http://www.openremote.org/x/nwFWAQ)    
@@ -7,6 +5,7 @@ There are: 1 [ZME WALLC S controller](http://forum.z-wave.me/viewtopic.php?f=342
 
 _Note: The hyperlinks on my devices refer to the description of an application/recipe involving that device._
 ****
+###Prepare RaspberryPi
 _HowTo_  (work in progress, not recommended to use)     
 Download **Rasbian-jessie-lite** from [raspberrypi.org](https://www.raspberrypi.org/downloads/raspbian/)
 Write image to SD card with [Win32diskimager](https://sourceforge.net/projects/win32diskimager/) or similar
