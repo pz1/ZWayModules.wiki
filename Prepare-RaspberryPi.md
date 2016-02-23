@@ -58,10 +58,9 @@ Restart your Raspberrypi:
 
 Recommendation: Now make a copy of your SDcard to serve as a base image for future rebuilds. Issue command
 
-**sudo shutdown -h now**
-
+**sudo shutdown -h now**    
+And wait 3 minutes before disconnecting the power.
 ***
 **With W32diskimager copy this basic image to permanent safe storage**
 ***
 
-And wait 3 minutes before disconnecting the power.
