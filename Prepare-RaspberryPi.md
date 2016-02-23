@@ -57,7 +57,7 @@ Restart your Raspberrypi:
 **sudo reboot**
 
 Recommendation: Now make a copy of your SDcard to serve as a base image for future rebuilds. Issue command
-
+**sudo service z-way-server stop**
 **sudo shutdown -h now**    
 And wait 3 minutes before disconnecting the power.
 ***
