@@ -41,7 +41,7 @@ tmpfs /var/run tmpfs defaults,noatime,nosuid,mode=0755,size=8m 0 0
 Save with [CTRL]-O, and is successful exit with [CTRL]-X    
 #### Install drivers for UPS Pico (Optional)      
 UPS Pico is a power backup system that dependent on the used battery can cope with power outages of a few minutes to a couple of hours.    
-[UPS Pico site](http://www.pimodules.com/). The [Simple installation guide](http://www.pimodules.com/_pdf/Simple_Setting_Guide_for_the_UPS_PIco.pdf) is the least confusing, and sufficiant in most cases.    
+[UPS Pico site](http://www.pimodules.com/). The [Simple installation guide](http://www.pimodules.com/_pdf/Simple_Setting_Guide_for_the_UPS_PIco.pdf) is the least confusing, and is sufficiant in most cases.    
 \<to be completed\>     
 #### Install WiringPi (Optional)
 I do use this module for controlling some device via the GPIO    
