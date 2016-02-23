@@ -1,5 +1,5 @@
-##\<Work in progress>    
-## Prepare SD card
+\<Work in progress>    
+## Preparation
 [See here](https://github.com/pz1/ZWayModules/wiki/Prepare-RaspberryPi)
 
 ## Backup
