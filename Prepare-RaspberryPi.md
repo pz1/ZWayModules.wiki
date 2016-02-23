@@ -22,7 +22,7 @@ Optional if you have more than one Raspberrypi do a rename:
 - Advanced
      - Hostname   
    
-Exit this configurator, and let it reboot. 
+**Finish** this configurator, and let it **reboot**. 
 
 Next install a stable Zway version followed by a restart of the raspberrypi.  
 **wget -q -O - razberry.z-wave.me/install/v2.2.1 | sudo bash**   
