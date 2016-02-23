@@ -1,5 +1,5 @@
 ####Objective
-To prepare a basic disk image tailored to your needs. This image should be stored safely, to enable rapid rebuilds of your system.    
+To prepare a basic SD card image tailored to your needs. This image should be stored safely, to enable rapid rebuilds of your system.    
    
 Download **Rasbian-jessie-lite** from [raspberrypi.org](https://www.raspberrypi.org/downloads/raspbian/)
 Write image to SD card with [Win32diskimager](https://sourceforge.net/projects/win32diskimager/) or similar
