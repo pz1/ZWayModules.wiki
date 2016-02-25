@@ -7,6 +7,7 @@ Routinely backup the following:
 - With the Expert User Interface **Network/Control/Create Backup**
 - With SmartHome, click tools icon in top right corner **Management/Backup**   
 - Save all userModules on a solid storage medium (you might later not be able to access a specific version of your favourite module)    
+**Nota Bene:** After you have included/excluded Z-Wave devices, do make a backup with Expert UI, so you can make a complete restore if your system controller(RaZberry,UZB1) is corrupted/dead.
 
 ## Restore
 The prerequisite for a restore is that your Z-Wave controller is undamaged and still has all devices included. If not, do follow the Clone procedure.    
