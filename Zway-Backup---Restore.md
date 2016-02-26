@@ -5,7 +5,7 @@ Home automation is not just a toy, but a [mission critical](https://en.wikipedia
 Routinely backup the following:
 - With the Expert User Interface **Network/Control/Create Backup**
 - With SmartHome, click tools icon in top right corner **Management/Backup**.   
-- Save all userModules on a solid storage medium (Even though they may get recovered automatically in the future, you still may later not be able to access a specific version of your favourite module).    
+- Save all third party Apps(/opt/z-way-server/automation/userModules) on a solid storage medium. Even though they may get recovered automatically in the future, you still may later not be able to access a specific version of your favourite module.    
 
 **Nota Bene:** After you have included/excluded Z-Wave devices, do make a backup with Expert UI, so you can make a complete restore if your system controller(RaZberry,UZB1) is corrupted/dead.
 
@@ -14,6 +14,7 @@ The prerequisite for a restore is that your Z-Wave controller is undamaged and s
 - In most cases it suffices if you do the restore via the Smart Home user interface. Even if your Expert UI looks terribly mixed-up. Click tools icon in top right corner **Management/Restore**.     
 - If you are unsuccessfull with the first step, reboot Raspberry Pi, and after some 5 minutes go to the Expert User Interface and see if you have lost any Z-Wave device settings. If so do a limited restore with **Network/Control/Restore** (don't tick the second check box)   
 ![](https://github.com/pz1/ZWayModules/blob/master/Restorelimited.PNG)   
+- If you do encounter problems with third party Apps, do copy your backed-up userModules to /opt/z-way-server/automation/userModules. Restart Z-Way with WebIF (http://Raspberrypi_IP:8084).    
 
 ## Clone   
 The following steps describe how to rebuild from existing backup files a functional copy for a (dis)similar system. The procedure was tested on backup sources from a _RaspberryPi B with RaZberry_ add-on, to a target _RaspberryPi 2 with UZB1_ stick.    
