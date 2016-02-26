@@ -1,7 +1,7 @@
 ####Objective
 To prepare a basic SD card image tailored to your needs. This image should be stored safely, to enable rapid rebuilds of your system.    
    
-Download **Rasbian-jessie-lite** from [raspberrypi.org](https://www.raspberrypi.org/downloads/raspbian/)
+If you do not intend to use keyboard and screen with your raspberryPi, download **Rasbian-jessie-lite** from [raspberrypi.org](https://www.raspberrypi.org/downloads/raspbian/), otherwise take the full version.
 Write image to SD card with [Win32diskimager](https://sourceforge.net/projects/win32diskimager/) or similar
 Insert SDcard in Raspberry (and if not yet done so Zwave>me RaZberry or UZB1) while disconnected. 
 Apply power, and wait two minutes or so to let the system start.
