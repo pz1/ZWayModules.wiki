@@ -16,6 +16,7 @@ Do a basic configuration with:
 **sudo raspi-config**   
 There:
 - Do Expand File system
+- Change User Password (choose safe password!)
 - Internationalisation
      - Set your TimeZone   
 
