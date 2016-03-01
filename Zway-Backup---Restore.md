@@ -1,5 +1,6 @@
 ## Introduction
-Home automation is not just a toy, but a [mission critical](https://en.wikipedia.org/wiki/Mission_critical) application. So proper backup and restore procedures are very important. You can create different levels of protection, ranging from just saving files, to keeping a working copy on an SD card or even a cloned complete working RaspberryPi installation. Be aware that it is best to do backup/restore with the same ZWay software versions.
+Home automation is not just a toy, but a [mission critical](https://en.wikipedia.org/wiki/Mission_critical) application. So proper backup and restore procedures are very important. You can create different levels of protection, ranging from just saving files, to keeping a working copy on an SD card or even a cloned complete working RaspberryPi installation. Be aware that it is best to do backup/restore with the same ZWay software versions.    
+Two tools are used in this procedure: _SmartHome_ (http://raspberrypi_IP:8083), and _Expert User Interface_ (http://raspberrypi_IP:8083/Expert). You can start Expert UI via SmartHome: click tool icon in top right corner and select **Devices**.    
 
 ## Backup
 Routinely backup the following:
